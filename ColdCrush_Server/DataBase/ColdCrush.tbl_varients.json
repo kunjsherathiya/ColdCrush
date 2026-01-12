@@ -1,0 +1,1026 @@
+[{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987571"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298756f"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.213Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-11T20:01:02.136Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987574"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298756f"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.215Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.215Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987578"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987576"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.218Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.218Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298757a"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987576"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.219Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.219Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298757e"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298757c"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.221Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.221Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987580"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298757c"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.222Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.222Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987584"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987582"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.224Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987586"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987582"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.225Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.225Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298758a"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987588"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.227Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.227Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298758c"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987588"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.228Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.228Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987590"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298758e"
+  },
+  "size": "450 ML",
+  "mrp": 150,
+  "sale": 130,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.230Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.230Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987592"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298758e"
+  },
+  "size": "750 ML",
+  "mrp": 250,
+  "sale": 210,
+  "pricePerSize": "0.3333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.231Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987596"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987594"
+  },
+  "size": "200 ML",
+  "mrp": 10,
+  "sale": 5,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.233Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.233Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987598"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987594"
+  },
+  "size": "750 ML",
+  "mrp": 20,
+  "sale": 10,
+  "pricePerSize": "0.02666666666666667/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.233Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.233Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298759a"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987594"
+  },
+  "size": "1000 ML",
+  "mrp": 50,
+  "sale": 20,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.234Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.234Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298759e"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298759c"
+  },
+  "size": "200 ML",
+  "mrp": 100,
+  "sale": 60,
+  "pricePerSize": "0.5/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.236Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.236Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875a0"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298759c"
+  },
+  "size": "750 ML",
+  "mrp": 200,
+  "sale": 100,
+  "pricePerSize": "0.26666666666666666/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.237Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875a2"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a8298759c"
+  },
+  "size": "1000 ML",
+  "mrp": 500,
+  "sale": 200,
+  "pricePerSize": "0.5/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.238Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875a6"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875a4"
+  },
+  "size": "200 ML",
+  "mrp": 20,
+  "sale": 15,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.240Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.240Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875a8"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875a4"
+  },
+  "size": "750 ML",
+  "mrp": 30,
+  "sale": 20,
+  "pricePerSize": "0.04/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.241Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.241Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875aa"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875a4"
+  },
+  "size": "1000 ML",
+  "mrp": 50,
+  "sale": 35,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.242Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.242Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875ae"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ac"
+  },
+  "size": "200 ML",
+  "mrp": 20,
+  "sale": 15,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.243Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.243Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875b0"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ac"
+  },
+  "size": "750 ML",
+  "mrp": 30,
+  "sale": 20,
+  "pricePerSize": "0.04/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.244Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.244Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875b2"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ac"
+  },
+  "size": "1000 ML",
+  "mrp": 50,
+  "sale": 35,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.245Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.245Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875b6"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875b4"
+  },
+  "size": "200 ML",
+  "mrp": 25,
+  "sale": 20,
+  "pricePerSize": "0.125/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.246Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.246Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875b8"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875b4"
+  },
+  "size": "750 ML",
+  "mrp": 50,
+  "sale": 35,
+  "pricePerSize": "0.06666666666666667/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.247Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.247Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875ba"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875b4"
+  },
+  "size": "1000 ML",
+  "mrp": 80,
+  "sale": 60,
+  "pricePerSize": "0.08/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.248Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.248Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875be"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875bc"
+  },
+  "size": "200 ML",
+  "mrp": 10,
+  "sale": 5,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.249Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875c0"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875bc"
+  },
+  "size": "750 ML",
+  "mrp": 20,
+  "sale": 10,
+  "pricePerSize": "0.02666666666666667/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.250Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.250Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875c2"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875bc"
+  },
+  "size": "1000 ML",
+  "mrp": 50,
+  "sale": 20,
+  "pricePerSize": "0.05/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.251Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.251Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875c6"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875c4"
+  },
+  "size": "200 ML",
+  "mrp": 35,
+  "sale": 30,
+  "pricePerSize": "0.175/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.254Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.254Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875c8"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875c4"
+  },
+  "size": "750 ML",
+  "mrp": 70,
+  "sale": 60,
+  "pricePerSize": "0.09333333333333334/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.255Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.255Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875cc"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ca"
+  },
+  "size": "200 ML",
+  "mrp": 35,
+  "sale": 20,
+  "pricePerSize": "0.175/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.266Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.266Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875ce"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ca"
+  },
+  "size": "750 ML",
+  "mrp": 75,
+  "sale": 65,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.267Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.267Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875d2"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875d0"
+  },
+  "size": "200 ML",
+  "mrp": 35,
+  "sale": 30,
+  "pricePerSize": "0.175/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.271Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.271Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875d4"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875d0"
+  },
+  "size": "750 ML",
+  "mrp": 70,
+  "sale": 60,
+  "pricePerSize": "0.09333333333333334/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.272Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.272Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875d8"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875d6"
+  },
+  "size": "200 ML",
+  "mrp": 40,
+  "sale": 35,
+  "pricePerSize": "0.2/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.273Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.273Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875da"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875d6"
+  },
+  "size": "750 ML",
+  "mrp": 75,
+  "sale": 65,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.274Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.274Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875de"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875dc"
+  },
+  "size": "200 Ml",
+  "mrp": 35,
+  "sale": 30,
+  "pricePerSize": "NaN/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.275Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.275Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875e0"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875dc"
+  },
+  "size": "750 Ml",
+  "mrp": 70,
+  "sale": 60,
+  "pricePerSize": "NaN/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.276Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.276Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875e4"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875e2"
+  },
+  "size": "200 Ml",
+  "mrp": 40,
+  "sale": 30,
+  "pricePerSize": "NaN/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.278Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875e6"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875e2"
+  },
+  "size": "750 Ml",
+  "mrp": 70,
+  "sale": 60,
+  "pricePerSize": "NaN/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.278Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875ea"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875e8"
+  },
+  "size": "450 ML",
+  "mrp": 45,
+  "sale": 40,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.281Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875ec"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875e8"
+  },
+  "size": "750 ML",
+  "mrp": 90,
+  "sale": 75,
+  "pricePerSize": "0.12/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.281Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875f0"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ee"
+  },
+  "size": "450 ML",
+  "mrp": 55,
+  "sale": 45,
+  "pricePerSize": "0.12222222222222222/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.283Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.283Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875f2"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875ee"
+  },
+  "size": "750 ML",
+  "mrp": 110,
+  "sale": 92,
+  "pricePerSize": "0.14666666666666667/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.283Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.283Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875f6"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875f4"
+  },
+  "size": "450 ML",
+  "mrp": 50,
+  "sale": 40,
+  "pricePerSize": "0.1111111111111111/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.286Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.286Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875f8"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875f4"
+  },
+  "size": "750 ML",
+  "mrp": 95,
+  "sale": 80,
+  "pricePerSize": "0.12666666666666668/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.286Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.286Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875fc"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875fa"
+  },
+  "size": "450 ML",
+  "mrp": 45,
+  "sale": 35,
+  "pricePerSize": "0.1/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.288Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a829875fe"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a829875fa"
+  },
+  "size": "750 ML",
+  "mrp": 90,
+  "sale": 75,
+  "pricePerSize": "0.12/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.288Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987602"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987600"
+  },
+  "size": "450 ML",
+  "mrp": 50,
+  "sale": 45,
+  "pricePerSize": "0.1111111111111111/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.290Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987604"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987600"
+  },
+  "size": "750 ML",
+  "mrp": 100,
+  "sale": 80,
+  "pricePerSize": "0.13333333333333333/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.290Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.290Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a82987608"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987606"
+  },
+  "size": "450 ML",
+  "mrp": 55,
+  "sale": 45,
+  "pricePerSize": "0.12222222222222222/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.292Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.292Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "681f2a0f6e5e5e8a8298760a"
+  },
+  "product": {
+    "$oid": "681f2a0f6e5e5e8a82987606"
+  },
+  "size": "750 ML",
+  "mrp": 105,
+  "sale": 90,
+  "pricePerSize": "0.14/ML",
+  "createdAt": {
+    "$date": "2025-05-10T10:27:27.293Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-10T10:27:27.293Z"
+  },
+  "__v": 0
+}]
